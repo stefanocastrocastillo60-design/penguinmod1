@@ -1,0 +1,8 @@
+{
+  "entity.penguinmod.penguin": "Pingüino",
+  "block.penguinmod.glacial_ice": "Hielo glacial",
+  "block.penguinmod.ice_bricks": "Ladrillos de hielo",
+  "item.penguinmod.penguin_feather": "Pluma de pingüino",
+  "item.penguinmod.penguin_spawn_egg": "Huevo generador de pingüino",
+  "biome.penguinmod.frozen_coast": "Costa Helada"
+}

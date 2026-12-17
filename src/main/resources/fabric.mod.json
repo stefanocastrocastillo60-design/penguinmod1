@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "penguinmod",
+  "version": "${version}",
+  "name": "Penguin Mod",
+  "description": "Agrega pingüinos, el bioma Costa Helada, bloques de hielo glacial y colonias de pingüinos.",
+  "authors": ["Tú"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.penguinmod.PenguinMod"],
+    "client": ["com.penguinmod.client.PenguinModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "entity.penguinmod.penguin": "Penguin",
+  "block.penguinmod.glacial_ice": "Glacial Ice",
+  "block.penguinmod.ice_bricks": "Ice Bricks",
+  "item.penguinmod.penguin_feather": "Penguin Feather",
+  "item.penguinmod.penguin_spawn_egg": "Penguin Spawn Egg",
+  "biome.penguinmod.frozen_coast": "Frozen Coast"
+}
